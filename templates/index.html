@@ -1,0 +1,301 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#071311">
+  <meta name="description" content="RainWise turns rainfall into smarter water storage, live tank insights and community conservation.">
+  <title>RainWise — Every Drop Counts</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}">
+  <script src="{{ url_for('static', filename='app.js') }}" defer></script>
+</head>
+<body>
+  <div class="ambient ambient-one" aria-hidden="true"></div>
+  <div class="ambient ambient-two" aria-hidden="true"></div>
+  <div class="rain-layer" aria-hidden="true"></div>
+  <header class="site-header" id="top">
+    <a class="brand" href="#home" aria-label="RainWise home">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 42 42" fill="none"><path d="M21 4C16 12 9 19 9 26a12 12 0 0 0 24 0c0-7-7-14-12-22Z" stroke="currentColor" stroke-width="2.3"/><path d="M14 27c.5 4 3 6 6 6" stroke="currentColor" stroke-width="2.3" stroke-linecap="round"/><circle cx="31.5" cy="10.5" r="2" fill="currentColor"/></svg>
+      </span>
+      <span class="brand-name">rainwise<span>.</span></span>
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false"><span></span><span></span></button>
+    <nav class="main-nav" id="mainNav" aria-label="Main navigation">
+      <a href="#about">Our mission</a>
+      <a href="#calculator">Calculator</a>
+      <a href="#monitor">Live monitor</a>
+      <a href="#community">Community</a>
+    </nav>
+    <div class="header-actions">
+      <button class="text-button" id="accountButton">Sign in</button>
+      <a class="button button-small button-outline" href="#calculator">Get started <span aria-hidden="true">↗</span></a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-image" aria-hidden="true"></div>
+      <div class="hero-shade" aria-hidden="true"></div>
+      <div class="hero-content">
+        <div class="eyebrow"><span class="status-dot"></span> A smarter way to live with rain</div>
+        <h1>THE FUTURE OF WATER<br>STARTS WITH <em>EVERY DROP.</em></h1>
+        <p class="hero-copy">Transforming rainfall into intelligent water conservation through technology, data and community action.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#about">Explore RainWise <span aria-hidden="true">↗</span></a>
+          <a class="button button-glass" href="#calculator"><span class="play-icon" aria-hidden="true">⌁</span> Calculate your potential</a>
+        </div>
+        <div class="hero-footnote"><span class="mini-ripple" aria-hidden="true"></span><span>Make every monsoon more meaningful.</span></div>
+      </div>
+      <div class="hero-aside">
+        <span class="aside-line"></span>
+        <span>INTELLIGENCE<br>FOR EVERY DROP</span>
+        <span class="aside-year">EST. FOR A<br>WATER-WISE FUTURE</span>
+      </div>
+      <div class="hero-bottom">
+        <div class="scroll-cue"><span></span> Scroll to explore</div>
+        <div class="hero-stat"><strong data-count="74" data-suffix="%">0%</strong><span>of rainwater can be lost<br>without capture planning*</span></div>
+        <p class="illustrative-note">*Illustrative project framing, not a measured statistic.</p>
+      </div>
+      <div class="hero-orbit" aria-hidden="true"><span></span><span></span><span></span></div>
+    </section>
+
+    <section class="trust-strip" aria-label="Sustainable development goals">
+      <p>Designed for a more resilient water future</p>
+      <div class="sdg-list">
+        <span><b>06</b> Clean water</span><span><b>11</b> Resilient cities</span><span><b>12</b> Responsible use</span><span><b>13</b> Climate action</span>
+      </div>
+      <span class="sdg-note">Aligned with UN Sustainable Development Goals</span>
+    </section>
+
+    <section class="section about-section" id="about">
+      <div class="section-kicker"><span>01</span> WHY RAINWISE</div>
+      <div class="about-grid">
+        <div class="section-heading">
+          <p class="overline">A new relationship with rain</p>
+          <h2>Rain is a resource.<br><em>Let's treat it like one.</em></h2>
+          <p class="project-full-name">Smart Rainwater Intelligence &amp; Community Water Conservation System</p>
+        </div>
+        <div class="about-intro">
+          <p>Every monsoon brings possibility. Yet without a plan, valuable rain runs off rooftops, storage overflows unnoticed and communities are left guessing about their water future.</p>
+          <a class="arrow-link" href="#solutions">See how it works <span>↘</span></a>
+        </div>
+      </div>
+      <div class="problem-grid" id="solutions">
+        <article class="problem-card problem-feature">
+          <span class="card-number">01 / THE CHALLENGE</span>
+          <div class="problem-symbol" aria-hidden="true">≈</div>
+          <h3>Water, wasted<br>in plain sight.</h3>
+          <p>Rainwater leaves hard surfaces before it can replenish local supply. Unplanned runoff can mean missed opportunities and avoidable pressure on groundwater.</p>
+          <span class="card-line"></span>
+        </article>
+        <article class="problem-card">
+          <span class="card-number">02 / NO PLAN</span>
+          <div class="line-icon" aria-hidden="true">⌗</div>
+          <h3>Storage without<br>the numbers.</h3>
+          <p>Choosing tank capacity is difficult when rainfall, roof area and material are not considered together.</p>
+        </article>
+        <article class="problem-card">
+          <span class="card-number">03 / OUT OF SIGHT</span>
+          <div class="line-icon" aria-hidden="true">◉</div>
+          <h3>Overflow no one<br>sees coming.</h3>
+          <p>Without timely level information, tanks may overflow in a storm or run dry when water is needed.</p>
+        </article>
+        <article class="problem-card">
+          <span class="card-number">04 / HARD TO ACT</span>
+          <div class="line-icon" aria-hidden="true">⌁</div>
+          <h3>Good intentions,<br>little guidance.</h3>
+          <p>Clear, accessible conservation guidance helps turn awareness into practical next steps.</p>
+        </article>
+      </div>
+      <div class="mission-banner">
+        <div class="mission-icon"><span>✳</span></div>
+        <p>RainWise connects <strong>rainfall intelligence, harvesting plans, tank monitoring</strong> and community insight — so better water decisions start at home and scale together.</p>
+        <a href="#calculator" class="round-link" aria-label="Explore the calculator">↗</a>
+      </div>
+    </section>
+
+    <section class="section calculator-section" id="calculator">
+      <div class="section-kicker"><span>02</span> YOUR ROOFTOP, REIMAGINED</div>
+      <div class="section-title-row">
+        <div><p class="overline">Smart harvesting calculator</p><h2>See what the rain<br><em>could become.</em></h2></div>
+        <p class="title-aside">A clear first estimate, built on your roof, your rainfall and your storage — not guesswork.</p>
+      </div>
+      <div class="calculator-layout">
+        <form class="glass-panel calculator-form" id="calculatorForm">
+          <div class="form-heading"><span class="form-step">01</span><div><h3>Your site details</h3><p>Tell us a little about your rooftop.</p></div></div>
+          <label class="field-label" for="roofArea">Rooftop area <span>m²</span></label>
+          <div class="input-wrap"><input id="roofArea" name="roof_area" type="number" min="1" max="1000000" step="any" value="120" required><span class="input-unit">m²</span></div>
+          <label class="field-label" for="rainfallInput">Average rainfall <span>mm</span></label>
+          <div class="input-wrap"><input id="rainfallInput" name="rainfall" type="number" min="0" max="10000" step="any" value="850" required><span class="input-unit">mm / year</span></div>
+          <label class="field-label" for="roofMaterial">Roof material</label>
+          <div class="select-wrap"><select id="roofMaterial" name="coefficient"><option value="0.95">Metal sheet · 0.95</option><option value="0.90" selected>Concrete / tile · 0.90</option><option value="0.80">Painted surface · 0.80</option><option value="0.75">Compacted earth · 0.75</option><option value="0.30">Vegetated roof · 0.30</option></select><span aria-hidden="true">⌄</span></div>
+          <label class="field-label" for="tankCapacity">Available tank capacity <span>litres</span></label>
+          <div class="input-wrap"><input id="tankCapacity" name="tank_capacity" type="number" min="0" max="1000000000" step="any" value="5000" required><span class="input-unit">L</span></div>
+          <button class="button button-primary button-wide" type="submit">Calculate my potential <span>↗</span></button>
+          <p class="form-disclaimer">Estimates use the entered rainfall and do not account for every site or weather condition.</p>
+          <p class="form-error" id="calculatorError" role="alert"></p>
+        </form>
+        <div class="results-panel" aria-live="polite">
+          <div class="results-top"><span class="live-label"><span class="status-dot"></span> YOUR ESTIMATE</span><span class="estimate-tag">ESTIMATE · NOT A GUARANTEE</span></div>
+          <div class="result-main">
+            <p>Potential harvest per year</p>
+            <strong id="harvestResult">—<small> L</small></strong>
+            <div class="result-meter"><span id="resultMeterFill"></span></div>
+            <div class="meter-labels"><span>0 L</span><span id="meterCapacityLabel">Tank capacity</span></div>
+          </div>
+          <div class="result-cards">
+            <div><span>STORED WITH CURRENT CAPACITY</span><strong id="storedResult">— <small>L</small></strong></div>
+            <div><span>ESTIMATED EXCESS</span><strong id="overflowResult">— <small>L</small></strong></div>
+            <div><span>RECHARGE OPPORTUNITY*</span><strong id="rechargeResult">— <small>L</small></strong></div>
+          </div>
+          <div class="formula-note"><span class="formula-icon">ƒx</span><p><strong>Transparent by design.</strong><br>Rainfall × roof area × runoff coefficient = estimated litres.</p></div>
+          <p class="recharge-note">*Potential excess only; recharge needs site-specific suitability assessment.</p>
+        </div>
+      </div>
+      <div class="recommendations-wrap">
+        <div class="recommendation-title"><div><p class="overline">Next best steps</p><h3>Recommendations that make sense.</h3></div><span class="rule-label">RULE-BASED GUIDANCE</span></div>
+        <div class="recommendation-grid" id="recommendationList"><div class="recommendation-card"><span>↗</span><h4>Start with your estimate</h4><p>Enter your site details to see practical recommendations.</p></div></div>
+      </div>
+    </section>
+
+    <section class="monitor-section" id="monitor">
+      <div class="monitor-glow" aria-hidden="true"></div>
+      <div class="section monitor-inner">
+        <div class="section-kicker"><span>03</span> CONNECTED WATER, CLEARER SIGHT</div>
+        <div class="monitor-header"><div><p class="overline">Live IoT water tank</p><h2>A little more<br><em>peace of mind.</em></h2></div><div class="demo-badge" id="sensorMode"><span class="status-dot"></span><span>DEMO MODE · SIMULATED</span></div></div>
+        <div class="monitor-dashboard">
+          <div class="tank-card">
+            <div class="tank-heading"><div><span class="micro-label">RAINWISE SENSOR / TANK 01</span><h3>Rooftop reserve</h3></div><span class="signal-icon" aria-label="Connection status">⌁</span></div>
+            <div class="tank-visual">
+              <div class="tank-measure"><span>100%</span><span>50%</span><span>0%</span></div>
+              <div class="tank-vessel"><div class="tank-water" id="tankWater"><span class="water-shimmer"></span></div><div class="tank-glass"></div><div class="tank-wave"></div><span class="tank-percent" id="tankPercent">—%</span></div>
+              <div class="tank-side-readout"><strong id="tankLevel">— <small>L</small></strong><span>current volume</span><i></i><strong id="tankRemaining">— <small>L</small></strong><span>capacity remaining</span></div>
+            </div>
+            <div class="tank-footer"><span id="tankStatus"><i class="status-dot"></i> Connecting…</span><span id="sensorUpdated">Waiting for reading</span></div>
+          </div>
+          <aside class="monitor-side">
+            <div class="alert-card" id="overflowAlert"><span class="alert-icon">↗</span><div><span class="micro-label">SYSTEM STATUS</span><h4 id="statusTitle">Checking tank level</h4><p id="statusDescription">The latest sensor reading will appear here.</p></div></div>
+            <div class="monitor-metric"><span class="micro-label">TANK CAPACITY</span><strong id="tankCapacityDisplay">1,000 <small>L</small></strong><span class="metric-rule"></span><p>Capacity shown is illustrative in demo mode.</p></div>
+            <div class="monitor-footnote"><span>i</span><p>Demo readings are simulated locally. Connect an ESP32 sensor to switch to hardware data.</p></div>
+          </aside>
+        </div>
+        <div class="integration-note"><span class="integration-icon">⌘</span><p><strong>Built to connect.</strong> ESP32 + ultrasonic sensor → <code>POST /api/sensor/readings</code> → secure RainWise dashboard. See <code>iot/esp32_rainwise.ino</code>.</p><span class="api-pill">REST API READY</span></div>
+      </div>
+    </section>
+
+    <section class="section rainfall-section" id="rainfall">
+      <div class="section-kicker"><span>04</span> RAINFALL INTELLIGENCE</div>
+      <div class="section-title-row">
+        <div><p class="overline">Read the rhythm of rain</p><h2>From rainfall<br><em>to foresight.</em></h2></div>
+        <div class="rainfall-controls"><label for="rainfallPeriod">Explore a view</label><div class="select-wrap select-dark"><select id="rainfallPeriod"><option value="daily">Daily · demo</option><option value="weekly" selected>Weekly · demo</option><option value="monthly">Monthly · demo</option></select><span>⌄</span></div></div>
+      </div>
+      <div class="rainfall-dashboard">
+        <div class="chart-card">
+          <div class="chart-heading"><div><span class="micro-label" id="weatherSourceHeading">RAINFALL HISTORY · SAMPLE DATA</span><h3 id="chartTitle">This week, at a glance</h3></div><span class="chart-total"><strong id="rainTotal">—</strong><small>mm / period</small></span></div>
+          <div class="chart-wrap"><canvas id="rainfallChart" aria-label="Sample rainfall chart" role="img"></canvas><div class="chart-tooltip" id="chartTooltip"></div></div>
+          <div class="chart-legend"><span><i></i> Daily rainfall</span><span class="sample-indicator" id="weatherMode">SAMPLE DATA · DEMO MODE</span></div>
+        </div>
+        <form class="manual-rain-card" id="manualRainForm">
+          <span class="micro-label">YOUR LOCAL OBSERVATION</span><div class="manual-rain-icon">☂</div>
+          <h3>Add rainfall<br>to your view.</h3><p>Log a manual observation to calculate a rooftop harvest estimate.</p>
+          <label class="field-label" for="manualRainfall">Rainfall measured</label>
+          <div class="input-wrap"><input type="number" id="manualRainfall" min="0" max="10000" step="any" placeholder="e.g. 24" required><span class="input-unit">mm</span></div>
+          <button class="button button-outline button-wide" type="submit">Estimate this rainfall <span>↗</span></button>
+          <p class="manual-result" id="manualRainResult" aria-live="polite"></p>
+          <p class="form-disclaimer">Weather API is optional; demo charts use sample values.</p>
+        </form>
+      </div>
+    </section>
+
+    <section class="section community-section" id="community">
+      <div class="section-kicker"><span>05</span> BETTER, TOGETHER</div>
+      <div class="section-title-row">
+        <div><p class="overline">Community water intelligence</p><h2>Small rooftops.<br><em>Collective impact.</em></h2></div>
+        <div class="community-blurb"><p>See how shared awareness can add up. These illustrative demo figures show the kind of insight a connected community can build.</p><span class="demo-label"><i></i> DEMO DATA · NOT LIVE COMMUNITY CLAIMS</span></div>
+      </div>
+      <div class="community-stats" id="communityStats">
+        <div><span>REGISTERED BUILDINGS</span><strong data-stat="registered_buildings">—</strong><small>Illustrative count</small></div>
+        <div><span>ESTIMATED RAIN CAPTURED</span><strong data-stat="estimated_collected_liters">—</strong><small>Litres · estimate</small></div>
+        <div><span>MONITORED TANKS</span><strong data-stat="monitored_tanks">—</strong><small>Illustrative count</small></div>
+        <div><span>WATER CONSERVATION POTENTIAL</span><strong data-stat="potential_conservation_liters">—</strong><small>Litres · estimate</small></div>
+      </div>
+      <div class="community-content">
+        <div class="building-list-card">
+          <div class="list-heading"><div><span class="micro-label">COMMUNITY SNAPSHOT</span><h3>Building contributions</h3></div><span class="demo-chip">DEMO DATA</span></div>
+          <div class="building-list" id="buildingList"><div class="building-row"><span>Loading sample buildings…</span></div></div>
+        </div>
+        <form class="add-building-card" id="buildingForm">
+          <span class="micro-label">ADD TO THE PICTURE</span><h3>Your building,<br>your contribution.</h3>
+          <p>Add a building to this project dashboard. Your estimate is saved in the local database.</p>
+          <label class="field-label" for="buildingName">Building name</label><input id="buildingName" name="name" type="text" maxlength="100" placeholder="e.g. Greenview School" required>
+          <div class="inline-fields"><div><label class="field-label" for="buildingType">Type</label><select id="buildingType" name="building_type"><option>House</option><option>School</option><option>College</option><option>Apartment</option><option>Community</option></select></div><div><label class="field-label" for="buildingArea">Roof area · m²</label><input id="buildingArea" name="roof_area" type="number" min="1" step="any" value="180" required></div></div>
+          <div class="inline-fields"><div><label class="field-label" for="buildingRainfall">Annual rain · mm</label><input id="buildingRainfall" name="annual_rainfall" type="number" min="0" step="any" value="850" required></div><div><label class="field-label" for="buildingCoefficient">Runoff factor</label><select id="buildingCoefficient" name="coefficient"><option value=".95">Metal · .95</option><option value=".9" selected>Concrete · .90</option><option value=".8">Painted · .80</option><option value=".3">Green roof · .30</option></select></div></div>
+          <button class="button button-primary button-wide" type="submit">Add building estimate <span>↗</span></button><p class="form-error" id="buildingError" role="alert"></p>
+        </form>
+      </div>
+    </section>
+
+    <section class="recharge-section" id="recharge">
+      <div class="section">
+        <div class="section-kicker"><span>06</span> LET THE GROUND DRINK</div>
+        <div class="section-title-row"><div><p class="overline">Groundwater recharge</p><h2>Return water<br><em>to its source.</em></h2></div><p class="title-aside">With the right site conditions, carefully designed recharge can help rainfall move back into the ground.</p></div>
+        <div class="recharge-grid">
+          <article class="recharge-card"><div class="recharge-art art-pit"><span></span><i></i><b></b></div><div class="recharge-card-meta"><span>01 / SHALLOW</span><span>↗</span></div><h3>Recharge pits</h3><p>Compact, stone-filled pits can collect runoff for infiltration where soils and groundwater conditions permit.</p></article>
+          <article class="recharge-card"><div class="recharge-art art-trench"><span></span><i></i><b></b></div><div class="recharge-card-meta"><span>02 / LINEAR</span><span>↗</span></div><h3>Recharge trenches</h3><p>Long, shallow channels spread rain across a larger area and can suit boundaries or landscaped strips.</p></article>
+          <article class="recharge-card"><div class="recharge-art art-well"><span></span><i></i><b></b></div><div class="recharge-card-meta"><span>03 / DEEPER</span><span>↗</span></div><h3>Recharge wells</h3><p>Engineered wells can convey water deeper underground and require especially careful design and filtration.</p></article>
+          <article class="recharge-card"><div class="recharge-art art-roof"><span></span><i></i><b></b></div><div class="recharge-card-meta"><span>04 / START HERE</span><span>↗</span></div><h3>Rooftop collection</h3><p>Clean roof runoff can be directed through screens and first-flush controls toward storage or a suitable recharge feature.</p></article>
+        </div>
+        <div class="safety-note"><span>!</span><p><strong>Recharge is site-specific.</strong> Soil permeability, groundwater depth and quality, contamination risk, local regulation and professional assessment all matter. This information is educational, not engineering advice.</p></div>
+      </div>
+    </section>
+
+    <section class="section team-section" id="team">
+      <div class="section-kicker"><span>07</span> THE PEOPLE BEHIND THE IDEA</div>
+      <div class="section-title-row"><div><p class="overline">One shared mission</p><h2>Different disciplines.<br><em>One water-wise future.</em></h2></div><p class="title-aside">RainWise is a student innovation project shaped by the belief that practical technology can help communities care for water together.</p></div>
+      <div class="team-grid">
+        <article class="team-card"><span>01 / WATER &amp; SUSTAINABILITY</span><div class="team-symbol">≈</div><h3>Conservation thinking</h3><p>Grounding the experience in responsible harvesting, water quality awareness and site-specific recharge guidance.</p></article>
+        <article class="team-card"><span>02 / PRODUCT &amp; DATA</span><div class="team-symbol">⌘</div><h3>Intelligence made clear</h3><p>Turning rainfall and roof inputs into estimates people can understand and use to make their next decision.</p></article>
+        <article class="team-card"><span>03 / CONNECTED TECHNOLOGY</span><div class="team-symbol">⌁</div><h3>From sensor to insight</h3><p>Connecting an ESP32 water-level sensor to a transparent dashboard that distinguishes real readings from demo data.</p></article>
+      </div>
+    </section>
+
+    <section class="section account-section" id="account">
+      <div class="section-kicker"><span>08</span> YOUR WATER-WISE WORKSPACE</div>
+      <div class="account-panel">
+        <div class="account-copy"><p class="overline">A personal place to begin</p><h2>Make your next<br>water decision <em>count.</em></h2><p>Create an account to see your added buildings and manage your profile. Community demo figures stay clearly labelled.</p><button class="button button-primary" id="accountCta">Create your free account <span>↗</span></button></div>
+        <div class="user-dashboard" id="userDashboard">
+          <div class="dashboard-empty" id="dashboardEmpty"><span class="dashboard-orb">✳</span><h3>Your RainWise dashboard</h3><p>Sign in or create an account to see your profile and saved building contributions.</p><button class="button button-outline" id="dashboardSignIn">Sign in to continue <span>↗</span></button></div>
+          <div class="dashboard-user hidden" id="dashboardUser"><div class="user-header"><div><span class="micro-label">WELCOME BACK</span><h3 id="userGreeting">Your dashboard</h3></div><button class="text-button" id="logoutButton">Sign out</button></div><form id="profileForm"><label class="field-label" for="profileName">Your name</label><div class="profile-input"><input id="profileName" maxlength="80" required><button type="submit" class="button button-small button-outline">Save profile</button></div></form><div class="saved-buildings"><span class="micro-label">YOUR SAVED BUILDINGS</span><div id="userBuildingList">No buildings added yet.</div></div><p class="form-error" id="profileMessage" role="status"></p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact-section" id="contact">
+      <div class="section contact-layout">
+        <div class="contact-copy"><p class="overline">A more water-wise world starts here</p><h2>Let's make<br><em>every drop count.</em></h2><p>Questions, ideas, or building a RainWise project at your school? We’d love to hear what you’re working on.</p><div class="contact-links"><span>PROJECT ENQUIRIES</span><a href="mailto:hello@rainwise.local">hello@rainwise.local ↗</a></div></div>
+        <form class="contact-form" id="contactForm"><span class="micro-label">SEND A NOTE</span><label for="contactName">Your name</label><input id="contactName" name="name" maxlength="100" placeholder="Name" required><label for="contactEmail">Email address</label><input id="contactEmail" name="email" type="email" maxlength="254" placeholder="you@example.com" required><label for="contactMessage">Your message</label><textarea id="contactMessage" name="message" rows="3" maxlength="3000" placeholder="Tell us what’s on your mind..." required></textarea><button class="button button-primary button-wide" type="submit">Send message <span>↗</span></button><p class="form-error" id="contactFeedback" role="status"></p></form>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="footer-top"><a class="brand" href="#home"><span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 42 42" fill="none"><path d="M21 4C16 12 9 19 9 26a12 12 0 0 0 24 0c0-7-7-14-12-22Z" stroke="currentColor" stroke-width="2.3"/><path d="M14 27c.5 4 3 6 6 6" stroke="currentColor" stroke-width="2.3" stroke-linecap="round"/></svg></span><span class="brand-name">rainwise<span>.</span></span></a><p>Every Drop Counts.<br>Every Drop Matters.</p><nav aria-label="Footer navigation"><a href="#about">Our mission</a><a href="#calculator">Calculator</a><a href="#monitor">Monitoring</a><a href="#recharge">Recharge guide</a><a href="#team">Project team</a></nav><a class="back-top" href="#top">BACK TO TOP ↑</a></div>
+    <div class="footer-bottom"><span>© 2026 RainWise · Student innovation project</span><span>SDG 06 · 11 · 12 · 13</span><span>Built for a more resilient water future.</span></div>
+  </footer>
+
+  <dialog class="auth-dialog" id="authDialog" aria-labelledby="authTitle">
+    <button class="dialog-close" id="dialogClose" aria-label="Close dialog">×</button>
+    <div class="auth-brand"><span class="brand-mark">◉</span> RAINWISE</div>
+    <div class="auth-tabs"><button class="auth-tab active" data-auth-tab="login">Sign in</button><button class="auth-tab" data-auth-tab="register">Create account</button></div>
+    <h2 id="authTitle">Welcome back.</h2><p class="auth-subtitle">Your water-wise workspace is waiting.</p>
+    <form id="loginForm" class="auth-form"><label for="loginEmail">Email address</label><input id="loginEmail" type="email" autocomplete="email" required><label for="loginPassword">Password</label><input id="loginPassword" type="password" autocomplete="current-password" required><button class="button button-primary button-wide" type="submit">Sign in <span>↗</span></button></form>
+    <form id="registerForm" class="auth-form hidden"><label for="registerName">Your name</label><input id="registerName" maxlength="80" autocomplete="name" required><label for="registerEmail">Email address</label><input id="registerEmail" type="email" maxlength="254" autocomplete="email" required><label for="registerPassword">Password <span>At least 8 characters</span></label><input id="registerPassword" type="password" minlength="8" maxlength="128" autocomplete="new-password" required><button class="button button-primary button-wide" type="submit">Create account <span>↗</span></button></form>
+    <p class="auth-feedback form-error" id="authFeedback" role="alert"></p>
+    <p class="auth-security">Your password is securely hashed. Your account data stays in this project database.</p>
+  </dialog>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
